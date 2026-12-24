@@ -54,19 +54,19 @@ The following screenshots show the application interface, prediction output, and
 
 The main interface where users enter the student information required by the prediction model.
 
-![Homepage](./screenshots/homepage.png)
+![MINDPULSE Homepage](./Mental-Health-Score%20project/screenshots/homepage.png)
 
 ### 02. Prediction Result
 
 The result screen showing the score returned by the machine-learning backend.
 
-![MINDPULSE Prediction Result](./screenshots/prediction-result.png)
+![MINDPULSE Prediction Result](./Mental-Health-Score%20project/screenshots/prediction-result.png)
 
 ### 03. API Documentation and Test
 
 The FastAPI Swagger interface, where the prediction endpoint can be inspected and tested.
 
-![MINDPULSE FastAPI API Test](./screenshots/api-test.png)
+![MINDPULSE FastAPI API Test](./Mental-Health-Score%20project/screenshots/api-test.png)
 
 ---
 
