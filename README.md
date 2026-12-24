@@ -54,7 +54,7 @@ The following screenshots show the application interface, prediction output, and
 
 The main interface where users enter the student information required by the prediction model.
 
-![Homepage](https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPOSITORY/main/screenshots/homepage.png)
+![Homepage](./screenshots/homepage.png)
 
 ### 02. Prediction Result
 
